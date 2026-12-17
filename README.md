@@ -22,7 +22,7 @@ dsh plugin --profile desktop add "link:<绝对路径>"
 例如：
 
 ```sh
-dsh plugin --profile desktop add "link:G:\\opencode-work\\dsh-model-doctor"
+dsh plugin --profile desktop add "link:<插件目录的绝对路径>"
 ```
 
 安装后重启 DSH，在左栏打开「模型渠道体检」。
